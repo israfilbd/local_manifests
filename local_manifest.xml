@@ -25,6 +25,10 @@
 <remove-project name="Lunaris-AOSP/vendor_lineage" />
 <project path="vendor/lineage" name="israfilbd/vendor_lineage" remote="ghub" revision="16.2" clone-depth="1" />
 
+<!-- Lunaris-AOSP/packages_modules_Wifi -->
+<remove-project name="Lunaris-AOSP/packages_modules_Wifi" />
+<project path="packages/modules/Wifi" name="realme-sdm710-devs/android_packages_modules_Wifi" remote="ghub" revision="16.2" />
+
 <!-- packages_modules_Connectivity -->
 <remove-project name="Lunaris-AOSP/packages_modules_Connectivity" />
 <project path="packages/modules/Connectivity" name="ij-israfil/packages_modules_Connectivity" remote="ghub" revision="lineage-23.2" />
