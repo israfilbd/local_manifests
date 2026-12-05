@@ -23,7 +23,7 @@
 
 <!-- Lunaris-AOSP/vendor_lineage -->
 <remove-project name="Lunaris-AOSP/vendor_lineage" />
-<project path="vendor/lineage" name="israfilbd/vendor_lineage" remote="ghub" revision="test" clone-depth="1" />
+<project path="vendor/lineage" name="israfilbd/vendor_lineage" remote="ghub" revision="16.2" clone-depth="1" />
 
 <!-- Lunaris-AOSP/packages_modules_Wifi -->
 <remove-project name="Lunaris-AOSP/packages_modules_Wifi" />
